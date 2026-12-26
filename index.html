@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="جدول هفتگی ساده برای ثبت عادت‌ها و کارهای روزانه">
+  <title>WeekMark</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <h1>WeekMark</h1>
+        <p class="subtitle">جدول هفتگی تو، ساده و مرتب</p>
+      </div>
+      <button id="themeBtn" class="secondary" type="button" aria-label="تغییر تم">☀️ تم سفید</button>
+    </header>
+
+    <section class="hint">یک‌بار لمس: <b class="green">✓</b> تیک&nbsp;&nbsp; · &nbsp;&nbsp;دوبار لمس: <b class="red">✕</b> ضربدر&nbsp;&nbsp; · &nbsp;&nbsp;بار بعد: پاک‌کردن خانه</section>
+
+    <section class="table-wrap" aria-label="جدول هفتگی">
+      <table id="weekTable">
+        <thead><tr id="headRow"><th class="task-head">عنوان</th></tr></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+
+    <section class="row-actions">
+      <button id="addRow" class="secondary" type="button">＋ افزودن ردیف</button>
+      <button id="removeRow" class="secondary" type="button">－ حذف ردیف آخر</button>
+    </section>
+    <button id="clearAll" class="danger" type="button">پاک کردن همه علامت‌ها</button>
+    <p class="footnote">اطلاعات روی همین دستگاه ذخیره می‌شود.</p>
+  </main>
+
+  <dialog id="confirmDialog">
+    <form method="dialog" class="dialog-content">
+      <h2>پاک‌سازی علامت‌ها؟</h2>
+      <p>همه تیک‌ها و ضربدرهای جدول پاک شوند؟</p>
+      <div class="dialog-actions">
+        <button value="cancel" class="secondary">انصراف</button>
+        <button id="confirmClear" value="confirm" class="danger">بله، پاک کن</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
